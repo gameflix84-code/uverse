@@ -14,7 +14,7 @@
   "hub": {
     "versionCode": 2,
     "versionName": "1.1",
-    "apk": "apks/U-Verse-1.1.apk",
+    "apk": "U-Verse.apk",
     "sha256": "b1eb35801aa7e7ad662f298123642c491c6a3b5c74c88c12be33feb1ab7a0a7b",
     "size": 52515
   },
@@ -39,30 +39,6 @@
       },
       "versionCode": 1,
       "versionName": "1.0",
-      "apk": "",
-      "sha256": "",
-      "size": 0,
-      "icon": ""
-    },
-    {
-      "id": "u-go",
-      "package": "",
-      "featured": true,
-      "name": "U-go",
-      "tagline": {
-        "de": "Hugo – dein Assistent mit eigenem Kopf",
-        "en": "Hugo – your assistant with a mind of his own"
-      },
-      "category": {
-        "de": "Assistent",
-        "en": "Assistant"
-      },
-      "description": {
-        "de": "Zwei leuchtende Pixel-Augen, eine eigene Persönlichkeit und eine Stimme: Hugo redet mit dir wie ein Freund und erledigt Dinge auf deinem Handy – Termine, Wecker, Notizen, Nachrichten, Routen und mehr.",
-        "en": "Two glowing pixel eyes, a personality and a voice: Hugo talks to you like a friend and gets things done on your phone – events, alarms, notes, messages, routes and more."
-      },
-      "versionCode": 1,
-      "versionName": "",
       "apk": "",
       "sha256": "",
       "size": 0,
@@ -116,6 +92,30 @@
       "icon": ""
     },
     {
+      "id": "u-go",
+      "package": "",
+      "featured": true,
+      "name": "U-go",
+      "tagline": {
+        "de": "Hugo – dein Assistent mit eigenem Kopf",
+        "en": "Hugo – your assistant with a mind of his own"
+      },
+      "category": {
+        "de": "Assistent",
+        "en": "Assistant"
+      },
+      "description": {
+        "de": "Zwei leuchtende Pixel-Augen, eine eigene Persönlichkeit und eine Stimme: Hugo redet mit dir wie ein Freund und erledigt Dinge auf deinem Handy – Termine, Wecker, Notizen, Nachrichten, Routen und mehr.",
+        "en": "Two glowing pixel eyes, a personality and a voice: Hugo talks to you like a friend and gets things done on your phone – events, alarms, notes, messages, routes and more."
+      },
+      "versionCode": 1,
+      "versionName": "",
+      "apk": "",
+      "sha256": "",
+      "size": 0,
+      "icon": ""
+    },
+    {
       "id": "u-pet",
       "package": "",
       "name": "U-Pet",
@@ -130,75 +130,6 @@
       "description": {
         "de": "Ein lebendiges Live-Wallpaper: Pflege dein Tier, spiel mit ihm Minispiele und schau zu, wie es seine kleine Welt erkundet.",
         "en": "A living wallpaper: care for your pet, play mini games together and watch it explore its little world."
-      },
-      "versionCode": 1,
-      "versionName": "",
-      "apk": "",
-      "sha256": "",
-      "size": 0,
-      "icon": ""
-    },
-    {
-      "id": "u-box",
-      "package": "",
-      "name": "U-Box",
-      "tagline": {
-        "de": "Box im Beat – mit zwei Fingern am Sandsack",
-        "en": "Box to the beat – two fingers on the bag"
-      },
-      "category": {
-        "de": "Spiele",
-        "en": "Games"
-      },
-      "description": {
-        "de": "Ein Rhythmusspiel mit Wumms: Tippe mit zwei Fingern im Takt und boxe am Sandsack – zu Musik aus dem Webradio.",
-        "en": "A rhythm game with punch: tap with two fingers to the beat and hit the heavy bag – to music from web radio."
-      },
-      "versionCode": 1,
-      "versionName": "",
-      "apk": "",
-      "sha256": "",
-      "size": 0,
-      "icon": ""
-    },
-    {
-      "id": "garage-life",
-      "package": "",
-      "name": "Garage Life",
-      "tagline": {
-        "de": "Schrauben, lernen, losfahren",
-        "en": "Wrench, learn, ride"
-      },
-      "category": {
-        "de": "Spiele",
-        "en": "Games"
-      },
-      "description": {
-        "de": "Der Mechaniker-Simulator für Roller und Motorräder – mit echter Technik zum Lernen.",
-        "en": "The mechanic simulator for scooters and motorcycles – with real tech to learn."
-      },
-      "versionCode": 1,
-      "versionName": "",
-      "apk": "",
-      "sha256": "",
-      "size": 0,
-      "icon": ""
-    },
-    {
-      "id": "kleinstadtglueck",
-      "package": "",
-      "name": "Kleinstadtglück",
-      "tagline": {
-        "de": "Bau deine Stadt – und bring sie durch den Winter",
-        "en": "Build your town – and get it through winter"
-      },
-      "category": {
-        "de": "Spiele",
-        "en": "Games"
-      },
-      "description": {
-        "de": "Ein gemütlicher Survival-City-Builder in Diorama-Optik: Häuser, Straßen, Bewohner mit Bedürfnissen, Missionen und harte Winter.",
-        "en": "A cozy survival city builder in diorama style: houses, roads, residents with needs, missions and harsh winters."
       },
       "versionCode": 1,
       "versionName": "",
